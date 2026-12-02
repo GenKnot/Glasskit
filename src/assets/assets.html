@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Media · Glasskit</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="assets.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="meta">
+        <div class="title" id="title" data-i18n="mediaTitle"></div>
+        <div class="sub" id="sub"></div>
+      </div>
+      <nav class="seg" id="filters">
+        <button data-filter="all" data-i18n="filterAll"></button>
+        <button data-filter="image" data-i18n="filterImages"></button>
+        <button data-filter="video" data-i18n="filterVideos"></button>
+        <button data-filter="svg">SVG</button>
+        <button data-filter="icon" data-i18n="filterIcons"></button>
+      </nav>
+      <div class="tools">
+        <button class="btn ghost" id="select-all"></button>
+        <button class="btn primary" id="zip"><span data-icon="download"></span><span id="zip-label"></span></button>
+      </div>
+    </header>
+    <p class="notice" id="streams" hidden></p>
+    <main class="grid" id="grid"></main>
+    <p class="empty" id="empty" data-i18n="mediaEmpty" hidden></p>
+    <div class="toast" id="toast"></div>
+    <script src="assets.js"></script>
+  </body>
+</html>

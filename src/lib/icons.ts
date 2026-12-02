@@ -1,0 +1,37 @@
+// 20px stroke icons, drawn for this project.
+const svg = (d: string) =>
+  `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+
+export const icons = {
+  dropper: svg('<path d="m11.5 5.5 3 3"/><path d="M13.2 3.8a2.1 2.1 0 0 1 3 3l-1.7 1.7-3-3z"/><path d="M11.5 5.5 4.6 12.4a2 2 0 0 0-.5.9L3.5 16.5l3.2-.6a2 2 0 0 0 .9-.5l6.9-6.9"/>'),
+  screen: svg('<rect x="2.5" y="3.5" width="15" height="10" rx="1.5"/><path d="M7 16.5h6"/><circle cx="10" cy="8.5" r="1.6"/>'),
+  visible: svg('<rect x="3" y="4" width="14" height="12" rx="1.5"/><path d="M3 7.5h14"/>'),
+  full: svg('<path d="M6 2.5h8a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 16V4A1.5 1.5 0 0 1 6 2.5Z"/><path d="M10 6.5v7"/><path d="m7.5 11 2.5 2.5 2.5-2.5"/>'),
+  area: svg('<path d="M3 6V4a1 1 0 0 1 1-1h2M14 3h2a1 1 0 0 1 1 1v2M17 14v2a1 1 0 0 1-1 1h-2M6 17H4a1 1 0 0 1-1-1v-2"/><rect x="7" y="7" width="6" height="6" rx="0.5"/>'),
+  palette: svg('<path d="M10 3a7 7 0 0 0 0 14c1 0 1.5-.6 1.5-1.4 0-.9-.6-1.2-.6-2 0-.9.7-1.6 1.6-1.6H14a3 3 0 0 0 3-3C17 5.8 13.9 3 10 3Z"/><circle cx="6.5" cy="9.5" r=".8" fill="currentColor"/><circle cx="8.5" cy="6.3" r=".8" fill="currentColor"/><circle cx="12" cy="6.3" r=".8" fill="currentColor"/>'),
+  gear: svg('<circle cx="10" cy="10" r="2.5"/><path d="M10 2.5v2M10 15.5v2M17.5 10h-2M4.5 10h-2M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4M15.3 15.3l-1.4-1.4M6.1 6.1 4.7 4.7"/>'),
+  back: svg('<path d="m11.5 5-5 5 5 5"/>'),
+  plus: svg('<path d="M10 4.5v11M4.5 10h11"/>'),
+  copy: svg('<rect x="6.5" y="6.5" width="10" height="10" rx="1.5"/><path d="M13.5 6.5V5A1.5 1.5 0 0 0 12 3.5H5A1.5 1.5 0 0 0 3.5 5v7A1.5 1.5 0 0 0 5 13.5h1.5"/>'),
+  download: svg('<path d="M10 3.5v9M6 9l4 4 4-4M4 16.5h12"/>'),
+  check: svg('<path d="m4.5 10.5 3.5 3.5 7.5-8"/>'),
+  close: svg('<path d="m5 5 10 10M15 5 5 15"/>'),
+  element: svg('<rect x="3" y="3" width="11" height="9" rx="1" stroke-dasharray="2 2"/><path d="m10 9 6.5 2.5-2.8 1.2-1.2 2.8z"/>'),
+  devices: svg('<rect x="2.5" y="4" width="11" height="8" rx="1.2"/><path d="M6 15h3.5"/><rect x="14" y="7.5" width="4" height="8" rx="1"/>'),
+  crosshair: svg('<path d="M10 2.5v4M10 13.5v4M2.5 10h4M13.5 10h4"/><circle cx="10" cy="10" r="1"/>'),
+  ruler: svg('<path d="M3.5 13.5 13.5 3.5l3 3-10 10z"/><path d="m6.5 10.5 1.5 1.5M9 8l1.5 1.5M11.5 5.5 13 7"/>'),
+  eye: svg('<path d="M2 10s3-5.5 8-5.5S18 10 18 10s-3 5.5-8 5.5S2 10 2 10Z"/><circle cx="10" cy="10" r="2.5"/>'),
+  image: svg('<rect x="3" y="3.5" width="14" height="13" rx="1.5"/><circle cx="7.5" cy="8" r="1.4"/><path d="m3.5 14.5 4-4 3 3 2-2 4 4"/>'),
+  scale: svg('<rect x="3" y="3" width="14" height="3" rx=".8"/><rect x="3" y="8.5" width="14" height="3" rx=".8"/><rect x="3" y="14" width="14" height="3" rx=".8"/>'),
+  clock: svg('<circle cx="10" cy="10" r="7"/><path d="M10 6v4l2.5 2"/>'),
+  trash: svg('<path d="M4 6h12M8 6V4.5h4V6M5.5 6l.7 10h7.6l.7-10"/>'),
+  arrow: svg('<path d="M4 16 15.5 4.5M9 4.5h6.5V11"/>'),
+  box: svg('<rect x="3.5" y="5" width="13" height="10" rx="1.5"/>'),
+  pen: svg('<path d="M3.5 16.5c2-4 4-1 6-4s2.5-6 6.5-8"/>'),
+  text: svg('<path d="M5 5h10M10 5v11"/>'),
+  blur: svg('<rect x="3.5" y="3.5" width="13" height="13" rx="1.5"/><path d="M3.5 8h13M3.5 12h13M8 3.5v13M12 3.5v13"/>'),
+  undo: svg('<path d="M7 6 4 9l3 3"/><path d="M4 9h8a4 4 0 0 1 0 8h-2"/>'),
+  redo: svg('<path d="m13 6 3 3-3 3"/><path d="M16 9H8a4 4 0 0 0 0 8h2"/>'),
+  chevron: svg('<path d="m8 5 5 5-5 5"/>'),
+  fit: svg('<path d="M3 7V4a1 1 0 0 1 1-1h3M13 3h3a1 1 0 0 1 1 1v3M17 13v3a1 1 0 0 1-1 1h-3M7 17H4a1 1 0 0 1-1-1v-3"/>'),
+};

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Colors · Glasskit</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="studio.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="brand"><span class="mark"></span><span data-i18n="colors"></span></div>
+      <nav class="seg">
+        <button data-view="page" data-i18n="pageColors"></button>
+        <button data-view="scale" data-i18n="scale"></button>
+      </nav>
+      <span class="spacer"></span>
+    </header>
+
+    <main class="wrap" id="page" hidden>
+      <div class="head">
+        <div>
+          <h1 id="page-title"></h1>
+          <p class="sub" id="page-sub"></p>
+        </div>
+        <div class="actions">
+          <button class="btn ghost" id="page-palette" data-i18n="addToPalette"></button>
+          <button class="btn ghost" id="page-css" data-i18n="copyCss"></button>
+          <button class="btn ghost" id="page-json" data-i18n="copyJson"></button>
+          <button class="btn ghost" id="page-png" data-i18n="savePng"></button>
+          <button class="btn primary" id="page-ase"><span data-icon="download"></span><span data-i18n="saveAse"></span></button>
+        </div>
+      </div>
+
+      <section>
+        <h2><span data-i18n="usedOnPage"></span> <span class="count" id="used-count"></span></h2>
+        <div class="cards" id="used"></div>
+      </section>
+      <section id="tokens-section">
+        <h2><span data-i18n="cssVariables"></span> <span class="count" id="tokens-count"></span></h2>
+        <div class="tokens" id="tokens"></div>
+      </section>
+      <section>
+        <h2 data-i18n="fromImages"></h2>
+        <div class="strip" id="image"></div>
+      </section>
+      <p class="empty" id="page-empty" data-i18n="studioEmpty" hidden></p>
+    </main>
+
+    <main class="wrap" id="scale" hidden>
+      <div class="head">
+        <div class="inputs">
+          <label class="input color">
+            <input type="color" id="picker" />
+            <input type="text" id="hex" spellcheck="false" maxlength="7" />
+          </label>
+          <label class="input">
+            <span data-i18n="name"></span>
+            <input type="text" id="name" value="brand" spellcheck="false" />
+          </label>
+        </div>
+        <div class="actions">
+          <button class="btn ghost" id="scale-palette" data-i18n="addToPalette"></button>
+          <button class="btn ghost" id="scale-v4">Tailwind v4</button>
+          <button class="btn ghost" id="scale-v3">Tailwind v3</button>
+          <button class="btn ghost" id="scale-css">CSS</button>
+          <button class="btn ghost" id="scale-json">JSON</button>
+          <button class="btn primary" id="scale-ase"><span data-icon="download"></span><span data-i18n="saveAse"></span></button>
+        </div>
+      </div>
+      <div class="ramp" id="ramp"></div>
+      <p class="note" data-i18n="scaleNote"></p>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="studio.js"></script>
+  </body>
+</html>

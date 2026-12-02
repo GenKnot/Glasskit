@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Capture · Glasskit</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="capture.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="lead">
+        <button class="btn ghost" id="to-library" data-i18n-title="allCaptures"><span data-icon="clock"></span><span data-i18n="history"></span></button>
+        <span class="sep"></span>
+        <div class="meta">
+          <div class="title" id="title">Capture</div>
+          <div class="sub" id="sub"></div>
+        </div>
+      </div>
+      <div class="tools" id="export-tools">
+        <button class="btn ghost" id="copy"><span data-icon="copy"></span><span data-i18n="copy"></span></button>
+        <button class="btn ghost" id="pdf">PDF</button>
+        <button class="btn ghost" id="jpg">JPG</button>
+        <button class="btn primary" id="png"><span data-icon="download"></span><span data-i18n="savePng"></span></button>
+      </div>
+      <div class="tools" id="library-tools" hidden>
+        <button class="btn ghost" id="clear-all"><span data-icon="trash"></span><span data-i18n="clearAll"></span></button>
+      </div>
+    </header>
+
+    <section id="editor" hidden>
+      <div class="dock">
+        <div class="seg" id="group" hidden></div>
+        <div class="toolbar">
+          <div class="cluster" id="tools">
+            <button class="tool" data-tool="arrow" data-i18n-title="toolArrow" data-icon="arrow"></button>
+            <button class="tool" data-tool="box" data-i18n-title="toolBox" data-icon="box"></button>
+            <button class="tool" data-tool="pen" data-i18n-title="toolPen" data-icon="pen"></button>
+            <button class="tool" data-tool="text" data-i18n-title="toolText" data-icon="text"></button>
+            <button class="tool" data-tool="blur" data-i18n-title="toolBlur" data-icon="blur"></button>
+          </div>
+          <span class="sep"></span>
+          <div class="cluster" id="colors"></div>
+          <span class="sep"></span>
+          <div class="cluster" id="sizes">
+            <button class="size" data-size="0" data-i18n-title="sizeThin"><i style="width:4px;height:4px"></i></button>
+            <button class="size" data-size="1" data-i18n-title="sizeMedium"><i style="width:7px;height:7px"></i></button>
+            <button class="size" data-size="2" data-i18n-title="sizeThick"><i style="width:10px;height:10px"></i></button>
+          </div>
+          <span class="sep"></span>
+          <div class="cluster">
+            <button class="tool" id="undo" data-i18n-title="undo" data-icon="undo"></button>
+            <button class="tool" id="redo" data-i18n-title="redo" data-icon="redo"></button>
+            <button class="tool" id="zoom" data-i18n-title="zoom" data-icon="fit"></button>
+          </div>
+        </div>
+      </div>
+      <main class="stage" id="stage">
+        <div class="paper" id="paper"><canvas id="canvas"></canvas></div>
+      </main>
+    </section>
+
+    <section id="library" hidden>
+      <main class="grid" id="grid"></main>
+      <p class="missing" id="library-empty" data-i18n="libraryEmpty" hidden></p>
+    </section>
+
+    <p class="missing" id="missing" data-i18n="captureMissing" hidden></p>
+    <div class="toast" id="toast"></div>
+    <script src="capture.js"></script>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Glasskit</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main id="home" class="view">
+      <header class="top">
+        <div class="brand"><span class="mark"></span>Glasskit</div>
+        <button class="icon-btn" id="open-settings" data-i18n-title="settings" data-icon="gear"></button>
+      </header>
+
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="color" data-i18n="tabColor"></button>
+        <button role="tab" data-tab="capture" data-i18n="tabCapture"></button>
+        <button role="tab" data-tab="tools" data-i18n="tabTools"></button>
+      </nav>
+
+      <p class="error" id="error" hidden></p>
+
+      <!-- Color -->
+      <section class="panel" data-panel="color">
+        <div class="tiles" id="pick-tiles">
+          <button class="tile" id="pick">
+            <span data-icon="dropper"></span>
+            <span class="tile-label" data-i18n="pickColor"></span>
+            <kbd data-key="pick-color"></kbd>
+          </button>
+          <button class="tile" id="pick-screen" hidden>
+            <span data-icon="screen"></span>
+            <span class="tile-label" data-i18n="pickAnywhere"></span>
+            <span class="tile-note" data-i18n="pickAnywhereNote"></span>
+          </button>
+        </div>
+
+        <div class="group" id="current-group" hidden>
+          <div class="current">
+            <div class="swatch" id="swatch"></div>
+            <div class="values" id="values"></div>
+          </div>
+          <div class="contrast" id="contrast"></div>
+          <button class="text-btn wide" id="open-scale"><span data-icon="scale"></span><span data-i18n="generateScale"></span></button>
+        </div>
+
+        <div class="group">
+          <div class="group-head">
+            <h2 data-i18n="recent"></h2>
+            <button class="text-btn" id="clear-history" data-i18n="clear"></button>
+          </div>
+          <div class="swatches" id="history"></div>
+          <p class="empty" id="history-empty" data-i18n="historyEmpty"></p>
+        </div>
+
+        <div class="group">
+          <div class="group-head">
+            <h2 data-i18n="palette"></h2>
+            <div class="actions">
+              <button class="text-btn" id="export-css" data-i18n="copyCss"></button>
+              <button class="text-btn" id="export-json" data-i18n="copyJson"></button>
+            </div>
+          </div>
+          <div class="swatches" id="palette"></div>
+          <p class="empty" id="palette-empty" data-i18n="paletteEmpty"></p>
+        </div>
+      </section>
+
+      <!-- Capture -->
+      <section class="panel" data-panel="capture" hidden>
+        <div class="list">
+          <button class="row" data-capture="visible"><span data-icon="visible"></span><span class="row-label" data-i18n="captureVisible"></span></button>
+          <button class="row" data-capture="full"><span data-icon="full"></span><span class="row-label" data-i18n="captureFull"></span><kbd data-key="capture-full"></kbd></button>
+          <button class="row" data-capture="area"><span data-icon="area"></span><span class="row-label" data-i18n="captureArea"></span><kbd data-key="capture-area"></kbd></button>
+          <button class="row" data-capture="element"><span data-icon="element"></span><span class="row-label" data-i18n="captureElement"></span><span class="row-note" data-i18n="captureElementNote"></span></button>
+          <button class="row" data-capture="devices"><span data-icon="devices"></span><span class="row-label" data-i18n="captureDevices"></span><span class="row-note">390 · 820 · 1440</span></button>
+        </div>
+
+        <div class="group">
+          <div class="group-head">
+            <h2 data-i18n="recentCaptures"></h2>
+            <button class="text-btn" id="open-library"><span data-icon="clock"></span><span data-i18n="history"></span></button>
+          </div>
+          <div class="thumbs" id="thumbs"></div>
+          <p class="empty" id="thumbs-empty" data-i18n="capturesEmpty"></p>
+        </div>
+      </section>
+
+      <!-- Tools -->
+      <section class="panel" data-panel="tools" hidden>
+        <div class="list">
+          <button class="row" id="measure"><span data-icon="ruler"></span><span class="row-label" data-i18n="measure"></span><kbd data-key="measure"></kbd></button>
+          <button class="row" id="ruler"><span data-icon="crosshair"></span><span class="row-label" data-i18n="pixelRuler"></span><span class="row-note" data-i18n="pixelRulerNote"></span><kbd data-key="ruler"></kbd></button>
+          <button class="row" data-collect="colors"><span data-icon="palette"></span><span class="row-label" data-i18n="pageColors"></span><span class="row-note" data-i18n="pageColorsNote"></span></button>
+          <button class="row" data-collect="assets"><span data-icon="image"></span><span class="row-label" data-i18n="media"></span><span class="row-note" data-i18n="mediaNote"></span></button>
+          <button class="row" id="scale"><span data-icon="scale"></span><span class="row-label" data-i18n="colorScale"></span><span class="row-note">50–950</span></button>
+        </div>
+
+        <div class="group">
+          <h2 data-i18n="colorVision"></h2>
+          <div class="segmented full" id="vision">
+            <button data-vision="none" data-i18n="visionOff"></button>
+            <button data-vision="protanopia" data-i18n="visionProtan" data-i18n-title="visionProtanTitle"></button>
+            <button data-vision="deuteranopia" data-i18n="visionDeutan" data-i18n-title="visionDeutanTitle"></button>
+            <button data-vision="tritanopia" data-i18n="visionTritan" data-i18n-title="visionTritanTitle"></button>
+            <button data-vision="achromatopsia" data-i18n="visionMono" data-i18n-title="visionMonoTitle"></button>
+          </div>
+          <p class="note" data-i18n="visionNote"></p>
+        </div>
+      </section>
+    </main>
+
+    <main id="settings" class="view" hidden>
+      <header class="top">
+        <button class="icon-btn" id="close-settings" data-i18n-title="back" data-icon="back"></button>
+        <div class="brand" data-i18n="settings"></div>
+        <span class="icon-btn"></span>
+      </header>
+
+      <section class="group">
+        <label class="field">
+          <span data-i18n="language"></span>
+          <select class="select" id="language"></select>
+        </label>
+      </section>
+
+      <section class="group">
+        <h2 data-i18n="tabColor"></h2>
+        <div class="field">
+          <span data-i18n="copyFormat"></span>
+          <div class="segmented" id="format"></div>
+        </div>
+        <label class="field">
+          <span data-i18n="copyOnPick"></span>
+          <input type="checkbox" class="switch" data-setting="copyOnPick" />
+        </label>
+      </section>
+
+      <section class="group">
+        <h2 data-i18n="tabCapture"></h2>
+        <label class="field">
+          <span data-i18n="keepHistory"></span>
+          <input type="checkbox" class="switch" data-setting="keepHistory" />
+        </label>
+        <p class="note" data-i18n="keepHistoryNote"></p>
+      </section>
+
+      <section class="group">
+        <h2>YouTube</h2>
+        <label class="field">
+          <span data-i18n="showDislikes"></span>
+          <input type="checkbox" class="switch" data-setting="dislikes" />
+        </label>
+        <label class="field">
+          <span data-i18n="ratioBar"></span>
+          <input type="checkbox" class="switch" data-setting="ratioBar" />
+        </label>
+        <p class="note" data-i18n="dislikesNote"></p>
+      </section>
+
+      <section class="group">
+        <h2 data-i18n="privacy"></h2>
+        <p class="note" data-i18n="privacyNote"></p>
+        <div class="field">
+          <span data-i18n="allSites"></span>
+          <button class="text-btn" id="revoke" data-i18n="revoke" hidden></button>
+          <span class="muted" id="access-state"></span>
+        </div>
+        <p class="note" data-i18n="allSitesNote"></p>
+      </section>
+
+      <footer class="foot" id="version"></footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
