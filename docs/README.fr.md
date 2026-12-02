@@ -25,6 +25,18 @@ On a tous quelques extensions qu’on utilise chaque jour : une pipette, un outi
 
 Glasskit rassemble ces outils du quotidien dans une seule extension que l’on peut vraiment lire. Le code n’est pas minifié, il n’y a aucune dépendance à l’exécution, et rien ne se connecte en douce. Glasskit n’accède à un onglet qu’après un clic sur son icône ou un raccourci clavier.
 
+<p align="center">
+  <img src="images/color.png" width="49%" alt="Color picker" />
+  <img src="images/ruler.png" width="49%" alt="Pixel ruler" />
+</p>
+<p align="center">
+  <img src="images/annotate.png" width="49%" alt="Capture and annotate" />
+  <img src="images/scale.png" width="49%" alt="Color scale" />
+</p>
+<p align="center">
+  <img src="images/page-colors.png" width="49%" alt="Page colors" />
+</p>
+
 ## Ce qu’il fait
 
 ### Couleur

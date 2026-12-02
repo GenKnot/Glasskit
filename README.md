@@ -25,6 +25,18 @@ Most of us have a handful of little browser extensions we use every day: a color
 
 Glasskit puts those everyday tools in one extension you can actually read. The code isn't minified, there are no runtime dependencies, and nothing calls home. It only touches a tab after you click its icon or press a shortcut.
 
+<p align="center">
+  <img src="docs/images/color.png" width="49%" alt="Color picker" />
+  <img src="docs/images/ruler.png" width="49%" alt="Pixel ruler" />
+</p>
+<p align="center">
+  <img src="docs/images/annotate.png" width="49%" alt="Capture and annotate" />
+  <img src="docs/images/scale.png" width="49%" alt="Color scale" />
+</p>
+<p align="center">
+  <img src="docs/images/page-colors.png" width="49%" alt="Page colors" />
+</p>
+
 ## What it does
 
 ### Color

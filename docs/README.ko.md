@@ -25,6 +25,18 @@
 
 Glasskit은 이런 일상 도구들을 직접 읽어 볼 수 있는 확장 프로그램 하나에 담았습니다. 코드는 압축하지 않았고, 런타임 의존성도 없으며, 몰래 외부로 연결하지도 않습니다. 아이콘을 클릭하거나 단축키를 누른 뒤에만 탭에 접근합니다.
 
+<p align="center">
+  <img src="images/color.png" width="49%" alt="Color picker" />
+  <img src="images/ruler.png" width="49%" alt="Pixel ruler" />
+</p>
+<p align="center">
+  <img src="images/annotate.png" width="49%" alt="Capture and annotate" />
+  <img src="images/scale.png" width="49%" alt="Color scale" />
+</p>
+<p align="center">
+  <img src="images/page-colors.png" width="49%" alt="Page colors" />
+</p>
+
 ## 할 수 있는 일
 
 ### 색상

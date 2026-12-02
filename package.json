@@ -10,7 +10,8 @@
     "watch": "node scripts/build.mjs --watch",
     "check": "tsc --noEmit",
     "test": "node scripts/test.mjs",
-    "icons": "node scripts/icons.mjs"
+    "icons": "node scripts/icons.mjs",
+    "zip": "npm run build && cd dist/chromium && zip -qrX ../glasskit-chromium-$npm_package_version.zip . -x \".*\""
   },
   "devDependencies": {
     "@types/chrome": "^0.0.287",

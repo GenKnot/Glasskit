@@ -25,6 +25,18 @@ Casi todos tenemos unas cuantas extensiones que usamos a diario: un selector de 
 
 Glasskit reúne esas herramientas de siempre en una sola extensión que puedes leer de verdad. El código no está minificado, no tiene dependencias en tiempo de ejecución y no se conecta a ningún sitio por su cuenta. Solo toca una pestaña después de que hagas clic en su icono o uses un atajo.
 
+<p align="center">
+  <img src="images/color.png" width="49%" alt="Color picker" />
+  <img src="images/ruler.png" width="49%" alt="Pixel ruler" />
+</p>
+<p align="center">
+  <img src="images/annotate.png" width="49%" alt="Capture and annotate" />
+  <img src="images/scale.png" width="49%" alt="Color scale" />
+</p>
+<p align="center">
+  <img src="images/page-colors.png" width="49%" alt="Page colors" />
+</p>
+
 ## Qué hace
 
 ### Color

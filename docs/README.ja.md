@@ -25,6 +25,18 @@
 
 Glasskit は、そうした日常の道具を「中身を読める」ひとつの拡張機能にまとめました。コードは圧縮しておらず、実行時の依存関係もなく、勝手に外部と通信することもありません。タブに触れるのは、アイコンをクリックするかショートカットを押したときだけです。
 
+<p align="center">
+  <img src="images/color.png" width="49%" alt="Color picker" />
+  <img src="images/ruler.png" width="49%" alt="Pixel ruler" />
+</p>
+<p align="center">
+  <img src="images/annotate.png" width="49%" alt="Capture and annotate" />
+  <img src="images/scale.png" width="49%" alt="Color scale" />
+</p>
+<p align="center">
+  <img src="images/page-colors.png" width="49%" alt="Page colors" />
+</p>
+
 ## できること
 
 ### カラー

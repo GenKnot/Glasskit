@@ -25,6 +25,18 @@
 
 Glasskit 把这些日常工具放进一个你真正读得懂的插件里。代码没有压缩混淆，没有任何运行时依赖，也不会偷偷联网。只有在你点击图标或按下快捷键之后，它才会接触当前的标签页。
 
+<p align="center">
+  <img src="images/color.png" width="49%" alt="Color picker" />
+  <img src="images/ruler.png" width="49%" alt="Pixel ruler" />
+</p>
+<p align="center">
+  <img src="images/annotate.png" width="49%" alt="Capture and annotate" />
+  <img src="images/scale.png" width="49%" alt="Color scale" />
+</p>
+<p align="center">
+  <img src="images/page-colors.png" width="49%" alt="Page colors" />
+</p>
+
 ## 能做什么
 
 ### 颜色

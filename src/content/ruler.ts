@@ -44,17 +44,19 @@ async function start(image: string) {
     Math.max(Math.abs(px[i] - px[j]), Math.abs(px[i + 1] - px[j + 1]), Math.abs(px[i + 2] - px[j + 2]));
   const at = (x: number, y: number) => (y * W + x) * 4;
 
-  // Walk from (x, y) until two neighbouring pixels differ more than the
-  // tolerance. Comparing neighbours, not the start colour, lets soft
-  // gradients pass while real edges stop the line.
+  // Walk from (x, y) until the colour changes. A hard edge shows up as a jump
+  // between neighbours; an anti-aliased edge spreads over a few pixels, so we
+  // also stop once we've drifted too far from the starting colour.
   const walk = (x: number, y: number, dx: number, dy: number) => {
+    const start = at(x, y);
     let cx = x;
     let cy = y;
     for (;;) {
       const nx = cx + dx;
       const ny = cy + dy;
       if (nx < 0 || ny < 0 || nx >= W || ny >= H) return { x: cx, y: cy };
-      if (diff(at(cx, cy), at(nx, ny)) > tolerance) return { x: cx, y: cy };
+      const next = at(nx, ny);
+      if (diff(at(cx, cy), next) > tolerance || diff(start, next) > tolerance) return { x: cx, y: cy };
       cx = nx;
       cy = ny;
     }

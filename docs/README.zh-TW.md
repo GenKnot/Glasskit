@@ -25,6 +25,18 @@
 
 Glasskit 把這些日常工具放進一個你真的讀得懂的擴充功能裡。程式碼沒有壓縮混淆，沒有任何執行期相依套件，也不會偷偷連網。只有在你點擊圖示或按下快捷鍵之後，它才會存取目前的分頁。
 
+<p align="center">
+  <img src="images/color.png" width="49%" alt="Color picker" />
+  <img src="images/ruler.png" width="49%" alt="Pixel ruler" />
+</p>
+<p align="center">
+  <img src="images/annotate.png" width="49%" alt="Capture and annotate" />
+  <img src="images/scale.png" width="49%" alt="Color scale" />
+</p>
+<p align="center">
+  <img src="images/page-colors.png" width="49%" alt="Page colors" />
+</p>
+
 ## 能做什麼
 
 ### 顏色
